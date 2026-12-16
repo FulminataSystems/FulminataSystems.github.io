@@ -76,6 +76,10 @@
   .card p { margin: 0; color: #2b2a28; }
   .card ul { margin: 0; padding-left: 18px; color: #2b2a28; }
   .card li { margin-bottom: 6px; }
+  .board { margin: 0; }
+  .board img { width: 100%; height: auto; display: block; border: 1px solid var(--line); }
+  .board figcaption { font-size: 13px; color: var(--muted); margin-top: 6px; }
+  .card p.note { font-size: 14px; background: var(--soft); border-left: 3px solid var(--yellow); padding: 10px 12px; }
   .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 6px; }
   .tag { font-size: 12px; font-weight: 500; padding: 4px 10px; background: var(--soft); border: 1px solid var(--line); }
 
@@ -162,6 +166,12 @@
               <li>Firmware with debounce and multi-threshold validation to cut false alarms</li>
               <li>IoT alerting when vibration crosses set limits</li>
             </ul>
+            <figure class="board">
+              <img src="projects/sensor-pcb/sensor-pcb-rev1-copper.png" alt="Top copper of the rev 1 sensor PCB: a 6-pin Arduino header, a 3-pin sensor header and two status LEDs with resistors" loading="lazy">
+              <figcaption>Rev 1 board, top copper (50 × 25 mm, 2-layer)</figcaption>
+            </figure>
+            <p class="note"><strong>Rev 1 known issue:</strong> the shared ground return for the two status LEDs stops about 0.16 mm short of the sensor header's GND pad, so the LEDs stay dark on bare boards. A short jumper from the trace end to H1 pin 2 fixes it. The next revision will close the gap.</p>
+            <p><a href="projects/sensor-pcb/sensor-pcb-rev1-gerbers.zip" download>Download rev 1 Gerbers (.zip)</a></p>
             <div class="tags">
               <span class="tag">Arduino</span><span class="tag">KiCad</span><span class="tag">Embedded C/C++</span><span class="tag">IoT</span>
             </div>
