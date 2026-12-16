@@ -144,11 +144,13 @@
             <h3>Autonomous Drone Claw and NFC Payload</h3>
             <p>A gripper and tag-reading payload for an autonomous hexacopter that finds a 6-inch foam cube, reads its NFC tag, and carries it back to the start zone. Built for a Raytheon-sponsored autonomous vehicle competition.</p>
             <ul>
-              <li>ESP32 controller driving a servo claw and three NFC readers on a shared I²C bus</li>
-              <li>Custom KiCad PCB with dual LM2596 buck converters off a 4S/5S LiPo, TVS input protection and local decoupling</li>
+              <li>ESP32 controller driving a servo claw and three NFC readers, each on its own SDA line with a shared clock</li>
+              <li>Custom 2-layer KiCad PCB (128 × 83 mm) with dual LM2596 buck converters off a 4S/5S LiPo: 5 V for the controller and readers, 7.5 V for the claw servo</li>
+              <li>Fused input with TVS protection, status LEDs on every rail, and a socketed ESP32 for quick swaps</li>
               <li>3D-printed NFC reader mount designed in Fusion 360</li>
               <li>Flight controller setup on a Cube Orange+ with ArduPilot and ExpressLRS radio</li>
             </ul>
+            <p class="note"><strong>Status:</strong> Rev A board layout is complete and passes DRC in KiCad 9. It has not been ordered yet.</p>
             <div class="tags">
               <span class="tag">ESP32</span><span class="tag">KiCad</span><span class="tag">NFC / ST25R3916</span><span class="tag">ArduPilot</span><span class="tag">Fusion 360</span>
             </div>
