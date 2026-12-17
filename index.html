@@ -198,6 +198,30 @@
           </div>
         </article>
 
+        <article class="card">
+          <div class="card-top"></div>
+          <div class="card-body">
+            <p class="kind">Digital logic · Computer architecture coursework</p>
+            <h3>Multi-Cycle CPU in SystemVerilog</h3>
+            <p>A small processor with a custom instruction set, written in SystemVerilog and verified in simulation with Icarus Verilog. Built for CE 4304 (Computer Architecture) at UT Dallas.</p>
+            <ul>
+              <li>24-bit datapath with a 16 × 24-bit register file (<code>r0</code> hardwired to 0) and an ALU with Zero, Negative and Carry flags</li>
+              <li>30-bit instructions in a separate ROM (Harvard architecture) with a 13-bit address space</li>
+              <li>Multi-cycle control FSM: fetch, decode, execute, writeback and branch states, 3 to 4 cycles per instruction</li>
+              <li>Nine instructions: ADD, SUB, MUL, ADDI, LOADI, CMP, BNE, NOP and HALT</li>
+              <li>Self-checking testbenches: both test programs pass, including a loop that sums 0 to 10 (r1 = 55)</li>
+            </ul>
+            <figure class="board">
+              <img src="projects/sv-multicycle-cpu/docs/program2_trace.png" alt="Step plot of register values per clock cycle for program 2: r1 (sum) climbs in steps to 55 and r2 (i) climbs to 11 by about cycle 180" loading="lazy">
+              <figcaption>Program 2 register trace: sum of 0 to 10 finishes at r1 = 55</figcaption>
+            </figure>
+            <p><a href="https://github.com/FulminataSystems/FulminataSystems.github.io/tree/main/projects/sv-multicycle-cpu">Source, testbenches and docs</a></p>
+            <div class="tags">
+              <span class="tag">SystemVerilog</span><span class="tag">Icarus Verilog</span><span class="tag">FSM design</span><span class="tag">Computer architecture</span>
+            </div>
+          </div>
+        </article>
+
       </div>
     </div>
   </section>
