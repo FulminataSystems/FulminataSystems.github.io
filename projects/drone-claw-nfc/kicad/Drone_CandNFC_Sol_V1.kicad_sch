@@ -1,0 +1,146 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "04250434-45ed-4bfa-a0ac-e384fc2c9942")
+	(paper "A4")
+	(title_block
+		(title "Drone Claw & NFC Controller")
+		(date "2026-12-13")
+		(rev "V1")
+		(company "UTDesign 2362")
+	)
+	(lib_symbols)
+	(sheet
+		(at 95.25 21.59)
+		(size 97.79 49.53)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "2b26510c-6606-424c-ba10-7e0184bbd183")
+		(property "Sheetname" "espAndSignal"
+			(at 95.25 20.2434 0)
+			(effects
+				(font
+					(size 2.54 2.54)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "espAndSignal.kicad_sch"
+			(at 95.25 71.7046 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Drone_CandNFC_Sol_V1"
+				(path "/04250434-45ed-4bfa-a0ac-e384fc2c9942"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 157.48 83.82)
+		(size 97.79 49.53)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "5666336c-249b-428b-86da-3b5607432c2c")
+		(property "Sheetname" "Debugging"
+			(at 157.48 82.4734 0)
+			(effects
+				(font
+					(size 2.54 2.54)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "debug.kicad_sch"
+			(at 157.48 133.9346 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Drone_CandNFC_Sol_V1"
+				(path "/04250434-45ed-4bfa-a0ac-e384fc2c9942"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 38.1 83.82)
+		(size 97.79 49.53)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "d0db191c-f25f-4e8e-9a49-81638014b6d1")
+		(property "Sheetname" "Power"
+			(at 38.1 82.4734 0)
+			(effects
+				(font
+					(size 2.54 2.54)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power.kicad_sch"
+			(at 38.1 133.9346 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Drone_CandNFC_Sol_V1"
+				(path "/04250434-45ed-4bfa-a0ac-e384fc2c9942"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
