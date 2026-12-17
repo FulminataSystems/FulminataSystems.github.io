@@ -94,6 +94,14 @@
   .focus h3 { margin: 0 0 12px; font-size: 14px; letter-spacing: 0.14em; text-transform: uppercase; }
   .focus ul { margin: 0; padding-left: 18px; }
   .focus li { margin-bottom: 6px; }
+  .focus h3 + ul + h3 { margin-top: 22px; }
+  .about .btns { margin-top: 8px; }
+  .research { margin-top: 40px; display: flex; gap: 32px; flex-wrap: wrap; align-items: flex-start; }
+  .research figure { flex: 1 1 360px; margin: 0; }
+  .research img { width: 100%; height: auto; display: block; border: 1px solid var(--line); }
+  .research-text { flex: 999 1 380px; min-width: 0; }
+  .research-text h3 { font-size: 21px; margin: 0 0 10px; line-height: 1.3; }
+  .research-text p { margin: 0 0 12px; color: #2b2a28; }
 
   .contact p { margin: 0 0 10px; }
   footer { border-top: 1px solid var(--line); padding: 28px 0 40px; color: var(--muted); font-size: 14px; }
@@ -207,21 +215,48 @@
   </section>
 
   <section id="about">
-    <div class="wrap about">
-      <div class="about-text">
-        <h2>About</h2>
-        <p>I'm Jordan Sherey, a Computer Engineering student at UT Dallas and a U.S. Army veteran. I work across the whole hardware stack, from RTL and FPGA design to PCB layout, embedded firmware and hands-on bring-up.</p>
-        <p>Fulminata comes from the Roman Legio XII Fulminata, the "Thunderbolt Legion." The sword and lightning stand for the same thing I aim for in every build: discipline and precision, with a lot of energy behind them.</p>
+    <div class="wrap">
+      <div class="about">
+        <div class="about-text">
+          <h2>About</h2>
+          <p>I'm Jordan Sherey, a Computer Engineering student at UT Dallas (B.S., May 2027) and the founder of Fulminata Systems. Before I got into engineering, I spent six years in the U.S. Army and Texas Army National Guard as an infantryman and squad leader, where I kept vehicle comms and weapons systems ready to go.</p>
+          <p>Now I design hardware: PCBs in KiCad, FPGA logic in Verilog/SystemVerilog, and embedded systems on ESP32 and Raspberry Pi. On my senior design team I built the payload board and claw for an autonomous hexacopter, and I run the team's $5,000 budget. I'm looking for a full-time hardware role after I graduate.</p>
+          <p>Fulminata comes from the Roman Legio XII Fulminata, the "Thunderbolt Legion." The sword and lightning stand for the same thing I aim for in every build: discipline and precision, with a lot of energy behind them.</p>
+          <div class="btns">
+            <a class="btn primary" href="about/Jordan_Sherey_Resume.pdf">Download resume (PDF)</a>
+            <a class="btn ghost" href="https://www.linkedin.com/in/jordan-sherey">LinkedIn</a>
+          </div>
+        </div>
+        <aside class="focus">
+          <h3>At a glance</h3>
+          <ul>
+            <li>B.S. Computer Engineering, UT Dallas, May 2027</li>
+            <li>A.S. Computer Engineering, Dallas College, 2025</li>
+            <li>U.S. Army and Texas Army National Guard, 2020 to 2026</li>
+            <li>2026 SPUR Award, UTD ECE</li>
+          </ul>
+          <h3>Focus areas</h3>
+          <ul>
+            <li>FPGA and digital design</li>
+            <li>Embedded systems and firmware</li>
+            <li>PCB design and bring-up</li>
+            <li>Cleanroom fabrication</li>
+            <li>UAV and robotics hardware</li>
+          </ul>
+        </aside>
       </div>
-      <aside class="focus">
-        <h3>Focus areas</h3>
-        <ul>
-          <li>FPGA and digital design</li>
-          <li>Embedded systems and firmware</li>
-          <li>PCB design and bring-up</li>
-          <li>UAV and robotics hardware</li>
-        </ul>
-      </aside>
+      <div class="research">
+        <figure>
+          <a href="about/SPUR-2026-SiO2-etch-poster.pdf"><img src="about/images/spur-2026-poster.jpg" alt="Research poster: Selective Silicon Dioxide Etching for Ion Implantation Preparation in Photonic Waveguides" loading="lazy"></a>
+        </figure>
+        <div class="research-text">
+          <p class="kind">Undergraduate research · URAP 2026 · SPUR Award</p>
+          <h3>Selective Silicon Dioxide Etching for Ion Implantation Preparation in Photonic Waveguides</h3>
+          <p>A cleanroom process for etching windows through about 5 µm of oxide cladding to expose silicon nitride waveguide cores, so photonic chips can go on to ion implantation. It combines AZ1512 photoresist masking, maskless UV lithography and BOE 7:1 wet etching, checked with profilometry and SEM.</p>
+          <p>With Evan Stewart and Stephen Heinrich-Barna (Anametric Inc.) and Joseph Friedman (UT Dallas NeuroSpinCompute Lab).</p>
+          <p><a href="about/SPUR-2026-SiO2-etch-poster.pdf">View the poster (PDF)</a></p>
+        </div>
+      </div>
     </div>
   </section>
 
