@@ -44,3 +44,12 @@ If you wire the address pins differently, change `TMP1075_ADDRESS` in `tmp1075.h
 ## Possible next step
 
 The TMP1075 has an ALERT pin with programmable high and low limits (registers 0x02 and 0x03). Wiring it to a GPIO interrupt would give over-temperature alerts without polling.
+
+## Skills shown
+
+- I²C driver written from the datasheet: bus probe, register pointer write, repeated start, two's-complement conversion
+- Wi-Fi station setup with retries and readable status codes
+- Embedded HTTP server (HTML page and a plain-text data endpoint) and a Telnet streaming server
+- Modular C++ firmware split into a driver, a network helper and the application
+
+*Embedded systems coursework.*

@@ -26,3 +26,12 @@ PlatformIO: open the folder, then Build and Upload. Serial monitor runs at 11520
 ## Known issue
 
 Serial control and EEPROM persistence work. During testing, the board didn't show up in a Bluetooth scan from an iPhone. The ESP32 uses Bluetooth Classic (SPP), which iPhones don't support, so test the Bluetooth side from an Android phone or a PC with a serial Bluetooth terminal app.
+
+## Skills shown
+
+- Bluetooth Classic (SPP) serial link alongside USB serial, with one command parser for both
+- Non-volatile state in the ESP32's emulated EEPROM (flash), restored on boot
+- Driving an inductive load safely: BJT low-side switch with a flyback diode
+- Switching a 12 V circuit from 3.3 V logic through a relay
+
+*Embedded systems coursework.*

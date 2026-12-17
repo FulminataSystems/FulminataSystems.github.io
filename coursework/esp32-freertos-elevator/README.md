@@ -36,3 +36,12 @@ Each LED needs a series current-limiting resistor (220 to 330 ohms).
 ## Build
 
 PlatformIO (VS Code): open the folder, then Build and Upload. Serial monitor runs at 115200 baud and logs button presses, moves and door events.
+
+## Skills shown
+
+- FreeRTOS: three prioritized tasks pinned to one core, a queue between producer and consumer, and a mutex around shared state
+- Finite state machine design (directional collective scheduling)
+- Software button debouncing and bit-mask request tracking
+- GPIO input with pull-ups and LED output on an ESP32
+
+*Embedded systems coursework.*

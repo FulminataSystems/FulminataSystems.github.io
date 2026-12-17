@@ -83,6 +83,10 @@
   .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 6px; }
   .tag { font-size: 12px; font-weight: 500; padding: 4px 10px; background: var(--soft); border: 1px solid var(--line); }
 
+  .course-list { margin: 0; padding-left: 18px; max-width: 760px; }
+  .course-list li { margin-bottom: 12px; color: #2b2a28; }
+  .course-list a { text-decoration: none; border-bottom: 2px solid var(--yellow); }
+
   .about { display: flex; gap: 48px; flex-wrap: wrap; }
   .about-text { flex: 999 1 460px; min-width: 0; }
   .about-text p { margin: 0 0 16px; }
@@ -109,6 +113,7 @@
     <a href="#top" aria-label="Fulminata Systems home"><img src="assets/logo-horizontal.svg" alt="Fulminata Systems"></a>
     <nav aria-label="Main">
       <a href="#projects">Projects</a>
+      <a href="#coursework">Coursework</a>
       <a href="#about">About</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -186,6 +191,18 @@
         </article>
 
       </div>
+    </div>
+  </section>
+
+  <section id="coursework">
+    <div class="wrap">
+      <h2>Embedded coursework</h2>
+      <p class="sub">Selected ESP32 firmware from my embedded systems classes, built with PlatformIO.</p>
+      <ul class="course-list">
+        <li><a href="https://github.com/FulminataSystems/FulminataSystems.github.io/tree/main/coursework/esp32-freertos-elevator"><strong>FreeRTOS 5-floor elevator</strong></a>: three prioritized tasks, a queue and a mutex running a directional-collective elevator state machine.</li>
+        <li><a href="https://github.com/FulminataSystems/FulminataSystems.github.io/tree/main/coursework/esp32-relay-bluetooth-eeprom"><strong>Relay controller with Bluetooth and EEPROM</strong></a>: switches a 12 V load through a BJT and relay from serial or Bluetooth, and remembers its state across power loss.</li>
+        <li><a href="https://github.com/FulminataSystems/FulminataSystems.github.io/tree/main/coursework/esp32-tmp1075-wifi-monitor"><strong>TMP1075 Wi-Fi temperature monitor</strong></a>: hand-written I²C sensor driver, served over a web page, a data endpoint and Telnet.</li>
+      </ul>
     </div>
   </section>
 
