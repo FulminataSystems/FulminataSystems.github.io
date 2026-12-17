@@ -245,11 +245,6 @@
           <a class="btn primary" href="#projects">See the projects</a>
           <a class="btn ghost" href="about/Jordan_Sherey_Resume.pdf">Resume (PDF)</a>
         </div>
-        <ul class="stats" aria-label="At a glance">
-          <li><strong>2</strong>custom PCBs</li>
-          <li><strong>1</strong>CPU in SystemVerilog</li>
-          <li><strong>3</strong>ESP32 firmware builds</li>
-        </ul>
       </div>
       <div class="hero-mark">
         <img class="logo-light" src="assets/mark.svg" alt="" aria-hidden="true">
@@ -263,7 +258,7 @@
       <div class="sec-head">
         <p class="sec-num">01</p>
         <h2>Projects</h2>
-        <p class="sub">Boards and logic I've designed myself, with the full design files for each.</p>
+        <p class="sub">My own boards and logic designs, with schematics, layouts, and source for each.</p>
       </div>
       <div class="project-list">
 
@@ -280,36 +275,36 @@
               <li>ESP32 runs a servo claw and three ST25R3916 NFC readers, each on its own SDA line with a shared clock</li>
               <li>Two LM2596 buck converters off a 4S/5S LiPo: 5 V for logic and readers, 7.5 V for the servo</li>
               <li>Fused, TVS-protected input, a status LED on every rail and a socketed ESP32 for quick swaps</li>
-              <li>Fusion 360 reader mount; Cube Orange+ flight controller on ArduPilot with ExpressLRS</li>
             </ul>
-            <span class="status">Rev A layout done, passes DRC · not yet ordered</span>
             <div class="links">
               <a href="https://github.com/FulminataSystems/FulminataSystems.github.io/tree/main/projects/drone-claw-nfc">Docs and design files</a>
               <a href="projects/drone-claw-nfc/gerbers/drone-claw-nfc-revA-gerbers.zip" download>Rev A Gerbers (.zip)</a>
             </div>
             <div class="tags">
-              <span class="tag">ESP32</span><span class="tag">KiCad 9</span><span class="tag">ST25R3916 NFC</span><span class="tag">Power design</span><span class="tag">ArduPilot</span><span class="tag">Fusion 360</span>
+              <span class="tag">ESP32</span><span class="tag">KiCad 9</span><span class="tag">ST25R3916 NFC</span><span class="tag">Power design</span><span class="tag">PWM servo control</span>
             </div>
           </div>
         </article>
 
         <article class="project">
           <figure class="shot">
-            <img src="projects/sensor-pcb/images/sensor-pcb-rev1-3d.png" alt="Render of the assembled rev 1 sensor PCB: green board with a 6-pin Arduino header, a 3-pin sensor socket, red and green status LEDs and two resistors" loading="lazy">
-            <figcaption>Rev 1 board, rendered from the EasyEDA layout · 50 × 25 mm, 2-layer</figcaption>
+            <img src="projects/sensor-pcb/images/sensor-pcb-rev1-easyeda-3d.png" alt="Rev 1 sensor PCB in EasyEDA's 3D view: blue board with a 6-pin Arduino header, a 3-pin sensor socket, two LEDs and two resistors" loading="lazy">
+            <figcaption>Rev 1 board in EasyEDA's 3D view · 50 × 25 mm, 2-layer</figcaption>
           </figure>
           <div class="project-body">
-            <p class="kind">Embedded · Personal project</p>
-            <h3>Vibration Sensor for Generator Monitoring</h3>
-            <p>A small monitor that watches a generator for abnormal vibration and sends an alert before a problem turns into a failure.</p>
+            <p class="kind">Embedded · IoT</p>
+            <h3>Generator Start Monitor</h3>
+            <p>A plug-in PCB that mounts any 3-pin sensor to an Arduino without a breadboard. Built first as a generator start monitor: an SW-420 picks up startup vibration and the Uno R4 WiFi sends real-time alerts.</p>
             <ul>
-              <li>Arduino-based design on a custom PCB laid out in EasyEDA</li>
-              <li>Firmware debounce and multi-threshold checks to cut false alarms</li>
-              <li>IoT alert when vibration crosses set limits</li>
+              <li>Modular: a 3-pin socket (5 V, GND, signal) takes any 3-pin sensor module, and a 6-pin header plugs into the Arduino</li>
+              <li>Two on-board status LEDs, each driven from its own Arduino pin for user feedback</li>
+              <li>Firmware confirms a start after 5 steady SW-420 readings in a row (one every 3 s) and a stop after 5 quiet ones, to minimize error</li>
+              <li>Start and stop go to Arduino IoT Cloud for alerts; the LEDs and the Uno's LED matrix show the state on the spot</li>
+              <li>Powered from the generator's battery: a battery terminal cable feeds a 12 V to 6 V DC converter, then a barrel plug into the Arduino</li>
             </ul>
             <p class="note"><strong>Rev 1 known issue:</strong> the LED ground trace stops 0.16 mm short of the header's GND pad, so the LEDs stay dark. A jumper to H1 pin 2 fixes it, and rev 2 will close the gap.</p>
             <div class="links">
-              <a href="https://github.com/FulminataSystems/FulminataSystems.github.io/tree/main/projects/sensor-pcb">Docs and design files</a>
+              <a href="https://github.com/FulminataSystems/FulminataSystems.github.io/tree/main/projects/sensor-pcb">Docs, design files and firmware</a>
               <a href="projects/sensor-pcb/gerbers/sensor-pcb-rev1-gerbers.zip" download>Rev 1 Gerbers (.zip)</a>
             </div>
             <div class="tags">
