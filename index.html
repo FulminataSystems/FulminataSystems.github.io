@@ -182,18 +182,18 @@
             <h3>Embedded Vibration Sensor for Generator Monitoring</h3>
             <p>A monitoring system that watches a generator for abnormal vibration and sends an alert when something looks wrong.</p>
             <ul>
-              <li>Arduino-based design on a custom PCB laid out in KiCad</li>
+              <li>Arduino-based design on a custom PCB laid out in EasyEDA</li>
               <li>Firmware with debounce and multi-threshold validation to cut false alarms</li>
               <li>IoT alerting when vibration crosses set limits</li>
             </ul>
             <figure class="board">
-              <img src="projects/sensor-pcb/images/sensor-pcb-rev1-copper.png" alt="Top copper of the rev 1 sensor PCB: a 6-pin Arduino header, a 3-pin sensor header and two status LEDs with resistors" loading="lazy">
-              <figcaption>Rev 1 board, top copper (50 × 25 mm, 2-layer)</figcaption>
+              <img src="projects/sensor-pcb/images/sensor-pcb-rev1-3d.png" alt="Render of the assembled rev 1 sensor PCB: green board with a 6-pin Arduino header, a 3-pin sensor socket, red and green status LEDs and two resistors" loading="lazy">
+              <figcaption>Rev 1 board, rendered from the EasyEDA layout (50 × 25 mm, 2-layer)</figcaption>
             </figure>
             <p class="note"><strong>Rev 1 known issue:</strong> the shared ground return for the two status LEDs stops about 0.16 mm short of the sensor header's GND pad, so the LEDs stay dark on bare boards. A short jumper from the trace end to H1 pin 2 fixes it. The next revision will close the gap.</p>
             <p><a href="https://github.com/FulminataSystems/FulminataSystems.github.io/tree/main/projects/sensor-pcb">Board documentation and all files</a> · <a href="projects/sensor-pcb/gerbers/sensor-pcb-rev1-gerbers.zip" download>Download rev 1 Gerbers (.zip)</a></p>
             <div class="tags">
-              <span class="tag">Arduino</span><span class="tag">KiCad</span><span class="tag">Embedded C/C++</span><span class="tag">IoT</span>
+              <span class="tag">Arduino</span><span class="tag">EasyEDA</span><span class="tag">Embedded C/C++</span><span class="tag">IoT</span>
             </div>
           </div>
         </article>
