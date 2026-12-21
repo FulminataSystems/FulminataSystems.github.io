@@ -6,6 +6,10 @@ Payload controller for the **Autonomous Drone Claw and NFC Payload** project. It
 
 ![Rev A top view (3D render, bare board)](images/drone-claw-nfc-revA-top.png)
 
+## Team poster
+
+[Fall 2026 senior design poster (PDF)](docs/AVC-2026-team-poster.pdf) for the UT Dallas CS 4485 / ECE 4388 Raytheon Autonomous Vehicle Competition team. The poster covers the whole team's drone. This repo documents only my part of it: the claw and NFC payload board (the ESP32 "MCU Bridge" with its servo/gripper and NFC reader on the poster's block diagram).
+
 | | |
 |---|---|
 | Size | 127.71 × 83.11 mm, 3 mm corner radius, 1.6 mm FR-4 |
